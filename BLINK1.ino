@@ -1,11 +1,11 @@
 #define BROCHE_LED_ROUGE 2
 void setup() {
-  pinMode(BROCHE_LED_ROUGE, OUTPUT);
+  pinMode(2, OUTPUT);
 }
 void loop() {
 
-  digitalWrite(BROCHE_LED_ROUGE, HIGH);
+  digitalWrite(2, HIGH);
   delay(1000);
-  digitalWrite(BROCHE_LED_ROUGE, LOW);    
+  digitalWrite(2, LOW);    
   delay(1000);
-  
+}
